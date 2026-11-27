@@ -1,0 +1,34 @@
+EDITOR-VIDEO-TARKOV — LICENÇA PROPRIETÁRIA "SOURCE-AVAILABLE"
+Copyright (c) 2026. Todos os direitos reservados.
+
+1. CÓDIGO ABERTO PARA LEITURA
+   O código-fonte, os guias e os recursos deste repositório podem ser lidos,
+   inspecionados e estudados livremente por qualquer pessoa.
+
+2. USO PERMITIDO (sem licença comercial)
+   Você pode baixar e executar este software, para fins pessoais, educacionais,
+   de avaliação e de teste, sem fins comerciais.
+
+3. USO PROIBIDO (sem licença comercial por escrito do titular)
+   É proibido, sem autorização prévia e por escrito do titular dos direitos:
+   a) revender, sublicenciar, alugar ou distribuir este software, no todo ou em parte;
+   b) incluí-lo em produtos, cursos, templates, plugins, pacotes de skills ou serviços
+      pagos, ou usá-lo para prestar serviços comerciais a terceiros;
+   c) publicar cópias, forks modificados ou derivados com finalidade comercial;
+   d) remover ou alterar avisos de direitos autorais e esta licença.
+
+4. LICENÇA COMERCIAL
+   Para uso comercial (agências, editores profissionais, empresas, criadores que
+   monetizem com o fluxo, revenda ou integração), solicite uma licença comercial
+   ao titular do repositório.
+
+5. SEM GARANTIA
+   O software é fornecido "como está", sem garantias de qualquer tipo. O titular
+   não se responsabiliza por danos decorrentes do uso. Componentes de terceiros
+   (por exemplo, a fonte Montserrat sob SIL OFL, o modelo YuNet do OpenCV Zoo e
+   bibliotecas open source instaladas pelo comando `instalar`) mantêm suas
+   respectivas licenças originais.
+
+6. VÍDEOS DE EXEMPLO
+   Os arquivos em `examples/` são materiais de demonstração e não podem ser
+   reutilizados, redistribuídos ou monetizados sem autorização.

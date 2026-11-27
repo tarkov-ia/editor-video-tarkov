@@ -1,0 +1,1318 @@
+{
+  "origem": "100 matrizes de ganchos de alta retenção em PT-BR",
+  "total_matrizes": 100,
+  "familias": {
+    "Dor nomeada em 2ª pessoa": 10,
+    "Contra-intuitivo / quebra de crença": 10,
+    "O erro comum": 10,
+    "Lista / número": 10,
+    "Confissão / vulnerabilidade (HERO)": 10,
+    "Promessa de atalho": 10,
+    "Pergunta que fisga": 10,
+    "Antes e depois / comparação": 10,
+    "Provocação / callout": 10,
+    "Novidade / tendência": 10
+  },
+  "modelos": [
+    {
+      "numero": 1,
+      "familia": "Dor nomeada em 2ª pessoa",
+      "familia_numero": 1,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Sua [parte do corpo] fica [problema] antes de [momento do dia] e você já nem sabe mais o que fazer.\"",
+      "gancho_textual": "OLEOSA ANTES DO ALMOÇO?",
+      "gancho_visual": "na cabine, encostando um lenço no rosto de perto pra mostrar o brilho da zona T",
+      "exemplos_verbais": [
+        "Sua pele fica oleosa antes do meio-dia e você já nem sabe mais o que passar.",
+        "Você escova, usa enxaguante, faz tudo certo, e mesmo assim tem medo de chegar perto de alguém de manhã."
+      ]
+    },
+    {
+      "numero": 2,
+      "familia": "Dor nomeada em 2ª pessoa",
+      "familia_numero": 1,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Você [faz o esforço certo] e [o problema] não passa. Não é frescura sua.\"",
+      "gancho_textual": "NÃO É FRESCURA SUA",
+      "gancho_visual": "no consultório, de jaleco, olhando pra câmera",
+      "exemplos_verbais": [
+        "Você escova três vezes por dia e a sensibilidade não passa. Não é frescura sua.",
+        "Você dorme oito horas e mesmo assim acorda como se não tivesse deitado a noite inteira."
+      ]
+    },
+    {
+      "numero": 3,
+      "familia": "Dor nomeada em 2ª pessoa",
+      "familia_numero": 1,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Você tenta [ação de disfarçar] todo dia e no fim parece que só [resultado ruim].\"",
+      "gancho_textual": "SOBRANCELHA FALHADA TE TRAVA",
+      "gancho_visual": "segurando um lápis de sobrancelha, olhando pro espelho tentando cobrir a falha",
+      "exemplos_verbais": [
+        "Você tenta preencher a falha da sobrancelha todo dia e no fim parece que borrou tudo.",
+        "Você treina glúteo há meses e olha no espelho procurando alguma diferença."
+      ]
+    },
+    {
+      "numero": 4,
+      "familia": "Dor nomeada em 2ª pessoa",
+      "familia_numero": 1,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Seu [item de beleza] [falha] e você acorda com [resultado frustrante].\"",
+      "gancho_textual": "ACORDANDO COM O OLHO VAZIO",
+      "gancho_visual": "no espelho de manhã, cara amassada, puxando de leve a pálpebra",
+      "exemplos_verbais": [
+        "Seus cílios caem no travesseiro e você acorda com meio olho vazio.",
+        "Você come igual a sua amiga e só você engorda."
+      ]
+    },
+    {
+      "numero": 5,
+      "familia": "Dor nomeada em 2ª pessoa",
+      "familia_numero": 1,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Você [sintoma ao acordar] e acha que é [causa errada]. Não é, é [problema real].\"",
+      "gancho_textual": "VOCÊ RANGE OS DENTES DORMINDO",
+      "gancho_visual": "apontando para a própria mandíbula com os dois dedos, expressão séria.",
+      "exemplos_verbais": [
+        "Você acorda com a mandíbula travada e acha que é só estresse. Não é, é bruxismo.",
+        "Você fecha a calça e vê aquela casquinha de laranja aparecer, mesmo magra."
+      ]
+    },
+    {
+      "numero": 6,
+      "familia": "Dor nomeada em 2ª pessoa",
+      "familia_numero": 1,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Você sente [sintoma] no fim do dia e sempre culpa [desculpa fácil].\" com [sintoma] e [desculpa]",
+      "gancho_textual": "NUCA PESADA NO FIM DO DIA?",
+      "gancho_visual": "ao lado do aparelho de pressão sobre a mesa, apontando pra ele de leve",
+      "exemplos_verbais": [
+        "Você sente a nuca pesada no fim do dia e sempre culpa o estresse do trabalho.",
+        "Você olha pro espelho de manhã e o rosto parece que escorregou uns milímetros pra baixo."
+      ]
+    },
+    {
+      "numero": 7,
+      "familia": "Dor nomeada em 2ª pessoa",
+      "familia_numero": 1,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Aquele [sintoma que some e volta] não some sozinho, só espera pra piorar.\"",
+      "gancho_textual": "A DOR PAROU? O PROBLEMA NÃO",
+      "gancho_visual": "com a mão apoiada no rosto, expressão de quem sente incômodo.",
+      "exemplos_verbais": [
+        "Aquela dor que vai e volta não some sozinha, ela só está esperando pra piorar.",
+        "Seu rosto fica vermelho do nada e você já nem sabe mais o que evitar."
+      ]
+    },
+    {
+      "numero": 8,
+      "familia": "Dor nomeada em 2ª pessoa",
+      "familia_numero": 1,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Você [faz o movimento] e sente [a dor] que te faz travar no meio.\" com [colchetes] editáveis",
+      "gancho_textual": "O JOELHO RECLAMA TODA VEZ QUE VOCÊ AGACHA",
+      "gancho_visual": "demonstrando um agachamento e parando na metade, a mão no joelho",
+      "exemplos_verbais": [
+        "Você agacha e sente uma fisgada no joelho que te faz travar no meio do movimento.",
+        "A espinha até sarou, mas deixou aquela marca escura que insiste em ficar meses no seu rosto."
+      ]
+    },
+    {
+      "numero": 9,
+      "familia": "Dor nomeada em 2ª pessoa",
+      "familia_numero": 1,
+      "categoria": "Parar o scroll",
+      "modelo": "\"[O problema] foi embora, mas deixou [a consequência] que fica há anos.\"",
+      "gancho_textual": "A MARCA QUE FICOU",
+      "gancho_visual": "mostrando a lateral do rosto sob a luz",
+      "exemplos_verbais": [
+        "A acne foi embora, mas deixou marcas que ficam há anos no seu rosto.",
+        "Você tá há dois meses no mesmo peso e já pensou em desistir dessa vez."
+      ]
+    },
+    {
+      "numero": 10,
+      "familia": "Dor nomeada em 2ª pessoa",
+      "familia_numero": 1,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Você [estratégia de defesa] antes que [o que você teme] aconteça.\"",
+      "gancho_textual": "VOCÊ ABANDONA PRIMEIRO PRA NÃO SER ABANDONADA.",
+      "gancho_visual": "consultório à noite, luz do abajur, tom sério e cuidadoso.",
+      "exemplos_verbais": [
+        "Você se afasta antes que a pessoa se afaste de você.",
+        "Você evita shortinho no verão inteiro só por causa daquelas estrias que ninguém precisa ver."
+      ]
+    },
+    {
+      "numero": 11,
+      "familia": "Contra-intuitivo / quebra de crença",
+      "familia_numero": 2,
+      "categoria": "Compartilhamento",
+      "modelo": "\"O [alimento acusado] não é o vilão do seu [problema]. O problema está em outro lugar.\" com [alimento] e [problema]",
+      "gancho_textual": "O OVO NÃO É O VILÃO",
+      "gancho_visual": "segurando um ovo na mão e balançando a cabeça em negativa, com humor leve",
+      "exemplos_verbais": [
+        "O ovo não é o vilão do seu colesterol. O verdadeiro problema está em outro canto do seu prato.",
+        "Passar protetor de manhã não protege a sua pele o dia inteiro, e quase ninguém sabe disso."
+      ]
+    },
+    {
+      "numero": 12,
+      "familia": "Contra-intuitivo / quebra de crença",
+      "familia_numero": 2,
+      "categoria": "Compartilhamento",
+      "modelo": "\"[Hábito que todo mundo prega] não resolve [problema]. Se fosse assim, ninguém teria [problema].\"",
+      "gancho_textual": "ÁGUA NÃO HIDRATA A PELE POR FORA",
+      "gancho_visual": "segurando um copo de água e apontando pra ele com cara de dúvida",
+      "exemplos_verbais": [
+        "Beber três litros de água não hidrata a sua pele por fora. Se hidratação fosse por dentro, ninguém teria pele ressecada.",
+        "Comer gordura não te deixa gordo. Comer açúcar escondido em quase tudo, esse sim."
+      ]
+    },
+    {
+      "numero": 13,
+      "familia": "Contra-intuitivo / quebra de crença",
+      "familia_numero": 2,
+      "categoria": "Compartilhamento",
+      "modelo": "\"[Repetir o cuidado óbvio] deixa [o resultado] pior, não melhor.\"",
+      "gancho_textual": "LAVAR DEMAIS PIORA A PELE",
+      "gancho_visual": "no banheiro, secando o rosto com a toalha",
+      "exemplos_verbais": [
+        "Lavar o rosto várias vezes por dia deixa a sua pele pior, não melhor.",
+        "Treinar todo santo dia atrapalha o seu resultado em vez de acelerar."
+      ]
+    },
+    {
+      "numero": 14,
+      "familia": "Contra-intuitivo / quebra de crença",
+      "familia_numero": 2,
+      "categoria": "Compartilhamento",
+      "modelo": "\"Tentar [a solução óbvia] o tempo todo pode te deixar [pior].\"",
+      "gancho_textual": "PENSAR POSITIVO DEMAIS SABOTA",
+      "gancho_visual": "sentado na poltrona do consultório, luz quente",
+      "exemplos_verbais": [
+        "Tentar pensar positivo o tempo todo pode te deixar mais ansioso.",
+        "Aquela saladinha 'saudável' às vezes tem mais açúcar que um refrigerante."
+      ]
+    },
+    {
+      "numero": 15,
+      "familia": "Contra-intuitivo / quebra de crença",
+      "familia_numero": 2,
+      "categoria": "Compartilhamento",
+      "modelo": "\"[Método A] entrega mais [resultado] que [método B], mesmo depois que você já foi embora.\" com [colchetes] editáveis",
+      "gancho_textual": "O FERRO SECA MAIS QUE A ESTEIRA",
+      "gancho_visual": "segurando um halter, passando reto pela esteira sem olhar",
+      "exemplos_verbais": [
+        "Musculação queima mais gordura que esteira, mesmo depois que você já foi embora.",
+        "Aquele enxaguante que arde e você acha que está limpando? Ele pode estar sabotando sua boca."
+      ]
+    },
+    {
+      "numero": 16,
+      "familia": "Contra-intuitivo / quebra de crença",
+      "familia_numero": 2,
+      "categoria": "Compartilhamento",
+      "modelo": "\"[Problema] não é só estética, ele afeta até [consequência inesperada].\"",
+      "gancho_textual": "DENTE TORTO NÃO É SÓ ESTÉTICA",
+      "gancho_visual": "apontando dos dentes para o estômago, explicando com a mão.",
+      "exemplos_verbais": [
+        "Dente torto não é só questão de estética, ele atrapalha até a sua digestão.",
+        "O produto 'zero' pode estar travando o seu emagrecimento."
+      ]
+    },
+    {
+      "numero": 17,
+      "familia": "Contra-intuitivo / quebra de crença",
+      "familia_numero": 2,
+      "categoria": "Compartilhamento",
+      "modelo": "\"[Hábito no horário X] não engorda. O que você come [o resto do tempo] sim.\"",
+      "gancho_textual": "O RELÓGIO NÃO ENGORDA NINGUÉM.",
+      "gancho_visual": "nutri montando um prato à noite, com luz baixa na cozinha",
+      "exemplos_verbais": [
+        "Comer à noite não engorda. O que você come o dia todo sim.",
+        "Passar dez produtos no rosto não é cuidado. É bagunça. Sua pele não precisa de rotina de laboratório."
+      ]
+    },
+    {
+      "numero": 18,
+      "familia": "Contra-intuitivo / quebra de crença",
+      "familia_numero": 2,
+      "categoria": "Compartilhamento",
+      "modelo": "\"Seu corpo não precisa de [modinha]. Ele já faz isso sozinho por meio de [função natural].\" com [modinha] e [função]",
+      "gancho_textual": "SEU CORPO JÁ TEM DETOX DE FÁBRICA",
+      "gancho_visual": "de jaleco, empurrando de leve um copo de suco verde pra longe, com humor",
+      "exemplos_verbais": [
+        "Seu corpo não precisa de suco detox. Ele já tem dois órgãos que fazem essa faxina de graça, todo dia.",
+        "Espremer a espinha não resolve, e é justamente o que transforma ela numa marca pra vida."
+      ]
+    },
+    {
+      "numero": 19,
+      "familia": "Contra-intuitivo / quebra de crença",
+      "familia_numero": 2,
+      "categoria": "Compartilhamento",
+      "modelo": "\"[Sintoma barulhento] não é sinal de [doença temida], e viver com medo disso te deixa mais [limitação] do que precisa.\"",
+      "gancho_textual": "JOELHO QUE ESTALA NÃO É ARTROSE",
+      "gancho_visual": "agachando e levantando de propósito para mostrar o estalo, depois sorrindo tranquilo",
+      "exemplos_verbais": [
+        "Joelho que estala não é sinal de artrose, e viver com medo desse barulho te deixa mais parado do que precisa.",
+        "O café não é o que te deixa ansioso. É o horário errado que você escolhe pra tomar ele."
+      ]
+    },
+    {
+      "numero": 20,
+      "familia": "Contra-intuitivo / quebra de crença",
+      "familia_numero": 2,
+      "categoria": "Compartilhamento",
+      "modelo": "\"[Prática subestimada] é mais importante que [prática famosa] pra quem tem [condição], e quase ninguém te conta isso.\"",
+      "gancho_textual": "FORTALECER VENCE ALONGAR",
+      "gancho_visual": "segurando um elástico de exercício em uma mão e mostrando o gesto de força",
+      "exemplos_verbais": [
+        "Fortalecer é mais importante que alongar pra quem tem dor crônica, e quase ninguém te conta isso.",
+        "Dor no dia seguinte não é sinal de treino bom. Muita gente treina errado e ainda dói."
+      ]
+    },
+    {
+      "numero": 21,
+      "familia": "O erro comum",
+      "familia_numero": 3,
+      "categoria": "Salvar",
+      "modelo": "\"O erro que quase todo mundo comete com [tema] é [ação errada] e achar que está certo.\"",
+      "gancho_textual": "O ERRO DO PROTETOR",
+      "gancho_visual": "mostrando a quantidade certa na ponta dos dedos",
+      "exemplos_verbais": [
+        "O erro que quase todo mundo comete com protetor solar é passar pouco e achar que está protegida.",
+        "O erro que faz a sua dor no ombro voltar: você fortalece o músculo errado achando que está ajudando."
+      ]
+    },
+    {
+      "numero": 22,
+      "familia": "O erro comum",
+      "familia_numero": 3,
+      "categoria": "Salvar",
+      "modelo": "\"O erro em [relação] é achar que [crença romantizada].\"",
+      "gancho_textual": "O ERRO QUE VOCÊ COMETE ACHANDO QUE É AMOR.",
+      "gancho_visual": "ambiente aconchegante, dois lugares na poltrona, tom reflexivo.",
+      "exemplos_verbais": [
+        "O erro no relacionamento é achar que amor de verdade não precisa de conversa difícil.",
+        "Você usa ácido à noite e esquece o protetor de dia. Isso é o mesmo que lixar a parede e depois jogar sol em cima."
+      ]
+    },
+    {
+      "numero": 23,
+      "familia": "O erro comum",
+      "familia_numero": 3,
+      "categoria": "Salvar",
+      "modelo": "\"O erro que estraga o seu [exame] acontece em [momento anterior que ninguém pensa].\" com [exame] e [momento]",
+      "gancho_textual": "SEU JANTAR ESTRAGA O EXAME",
+      "gancho_visual": "de jaleco, segurando um pedido de exame, tom didático",
+      "exemplos_verbais": [
+        "O erro que estraga o resultado do seu exame de colesterol acontece na noite anterior, na hora do jantar.",
+        "Pular refeição pra 'economizar' é o erro que te faz atacar a despensa à noite."
+      ]
+    },
+    {
+      "numero": 24,
+      "familia": "O erro comum",
+      "familia_numero": 3,
+      "categoria": "Salvar",
+      "modelo": "\"Fazer [a mesma coisa há tempo] é o motivo secreto de você estar [estagnado].\" com [colchetes] editáveis",
+      "gancho_textual": "MESMO TREINO SEMPRE = CORPO PARADO",
+      "gancho_visual": "folheando uma ficha de treino toda gasta e amassada",
+      "exemplos_verbais": [
+        "Fazer o mesmo treino há meses é o motivo secreto de você estar estagnado.",
+        "A pergunta que ninguém quer responder: você usa a mesma escova há quantos meses?"
+      ]
+    },
+    {
+      "numero": 25,
+      "familia": "O erro comum",
+      "familia_numero": 3,
+      "categoria": "Salvar",
+      "modelo": "\"O erro em [tema] é [ação] só quando [ponto extremo].\"",
+      "gancho_textual": "VOCÊ SÓ DESCANSA QUANDO JÁ NÃO SOBRA NADA.",
+      "gancho_visual": "ambiente calmo, ombros baixos, tom empático, câmera próxima.",
+      "exemplos_verbais": [
+        "O erro no esgotamento é descansar só quando você já não aguenta mais.",
+        "Prender a respiração no esforço é o erro que trava sua força na hora H."
+      ]
+    },
+    {
+      "numero": 26,
+      "familia": "O erro comum",
+      "familia_numero": 3,
+      "categoria": "Salvar",
+      "modelo": "\"O erro que trava seu [parte do corpo]: você [hábito comum] por horas e nem percebe.\"",
+      "gancho_textual": "O CELULAR TRAVA SEU PESCOÇO",
+      "gancho_visual": "olhando para o celular com a cabeça muito baixa, depois erguendo a tela na altura dos olhos",
+      "exemplos_verbais": [
+        "O erro que trava seu pescoço: você olha pro celular com a cabeça caída por horas e nem percebe.",
+        "Quem usa aparelho e escova com pressa está acumulando cárie bem embaixo do bracket."
+      ]
+    },
+    {
+      "numero": 27,
+      "familia": "O erro comum",
+      "familia_numero": 3,
+      "categoria": "Salvar",
+      "modelo": "\"Você faz [descuido] achando que é só uma vez. [Multiplicação no tempo] vira [número que assusta].\"",
+      "gancho_textual": "DORMIR DE MAQUIAGEM SOMA",
+      "gancho_visual": "se maquiando ao contrário, com lenço demaquilante, tirando tudo na frente do espelho",
+      "exemplos_verbais": [
+        "Dorme de maquiagem uma vez achando que é só uma noite. Uma vez por semana, no ano, são cinquenta e duas agressões na sua pele.",
+        "Segurar a escova com a mão fechada faz você apertar muito mais do que precisa."
+      ]
+    },
+    {
+      "numero": 28,
+      "familia": "O erro comum",
+      "familia_numero": 3,
+      "categoria": "Salvar",
+      "modelo": "\"O erro de [tarefa]: fazer tudo igual e desistir em [tempo curto].\"",
+      "gancho_textual": "MARMITA REPETIDA É MARMITA ABANDONADA.",
+      "gancho_visual": "nutri mostrando potes de cores e alimentos diferentes lado a lado",
+      "exemplos_verbais": [
+        "O erro da marmita: montar tudo igual e desistir na quarta.",
+        "Você faz sobrancelha uma vez e some por seis meses. Sem manutenção, o design se perde e você volta pro ponto zero."
+      ]
+    },
+    {
+      "numero": 29,
+      "familia": "O erro comum",
+      "familia_numero": 3,
+      "categoria": "Salvar",
+      "modelo": "\"O erro com [tema] é tentar [ação forçada]. Quanto mais tenta, mais [resultado oposto].\"",
+      "gancho_textual": "TENTAR DORMIR É O QUE TE MANTÉM ACORDADA.",
+      "gancho_visual": "consultório à noite, luz bem baixa, voz baixa e serena.",
+      "exemplos_verbais": [
+        "O erro com o sono é tentar dormir. Quanto mais você tenta, mais acordada você fica.",
+        "Você pega peso do chão dobrando a coluna em vez das pernas, e é assim que a lombar se prejudica aos poucos."
+      ]
+    },
+    {
+      "numero": 30,
+      "familia": "O erro comum",
+      "familia_numero": 3,
+      "categoria": "Salvar",
+      "modelo": "\"Esperar [sinal extremo] pra agir é o erro que sai mais caro.\"",
+      "gancho_textual": "ESPERAR DOER SAI CARO",
+      "gancho_visual": "sentado ao lado da cadeira, mostrando o calendário no celular.",
+      "exemplos_verbais": [
+        "Esperar doer pra marcar consulta é o erro que sai mais caro no fim das contas.",
+        "O erro depois do procedimento que joga todo o resultado fora."
+      ]
+    },
+    {
+      "numero": 31,
+      "familia": "Lista / número",
+      "familia_numero": 4,
+      "categoria": "Salvar",
+      "modelo": "\"[Número] exercícios de [tempo] que aliviam a [dor] mais rápido que [alternativa comum].\"",
+      "gancho_textual": "3 EXERCÍCIOS PRA LOMBAR EM 5 MIN",
+      "gancho_visual": "deitado no mat mostrando o primeiro dos três exercícios, com a mão indicando \"três\"",
+      "exemplos_verbais": [
+        "3 exercícios de 5 minutos que aliviam a dor lombar mais rápido que qualquer remédio.",
+        "Três sinais no seu corpo que podem indicar colesterol alto e que você ignora quase todo dia."
+      ]
+    },
+    {
+      "numero": 32,
+      "familia": "Lista / número",
+      "familia_numero": 4,
+      "categoria": "Salvar",
+      "modelo": "\"[Número] erros que estão travando o seu [objetivo] sem você fazer ideia.\" com [colchetes] editáveis",
+      "gancho_textual": "5 ERROS QUE TRAVAM A SUA HIPERTROFIA",
+      "gancho_visual": "ao lado dos aparelhos, mostrando 5 dedos pra câmera",
+      "exemplos_verbais": [
+        "5 erros que estão travando a sua hipertrofia sem você fazer ideia.",
+        "4 frases que parecem cuidado, mas são autossabotagem disfarçada."
+      ]
+    },
+    {
+      "numero": 33,
+      "familia": "Lista / número",
+      "familia_numero": 4,
+      "categoria": "Salvar",
+      "modelo": "\"[Número] coisas que [problema] faz com você sem você perceber.\"",
+      "gancho_textual": "5 COISAS QUE A BAIXA AUTOESTIMA FAZ COM VOCÊ.",
+      "gancho_visual": "ambiente aconchegante, luz suave, tom sério e cuidadoso.",
+      "exemplos_verbais": [
+        "5 coisas que a baixa autoestima faz com você sem pedir licença.",
+        "Quatro erros de escovação que sabotam o seu sorriso todo santo dia."
+      ]
+    },
+    {
+      "numero": 34,
+      "familia": "Lista / número",
+      "familia_numero": 4,
+      "categoria": "Salvar",
+      "modelo": "\"[Número] hábitos do dia a dia que estão piorando [o problema] sem você notar.\"",
+      "gancho_textual": "3 HÁBITOS E AS OLHEIRAS",
+      "gancho_visual": "apontando pra área abaixo dos olhos",
+      "exemplos_verbais": [
+        "Três hábitos do dia a dia que estão deixando as suas olheiras mais fundas.",
+        "Três hábitos que causam bruxismo sem você nem desconfiar."
+      ]
+    },
+    {
+      "numero": 35,
+      "familia": "Lista / número",
+      "familia_numero": 4,
+      "categoria": "Salvar",
+      "modelo": "\"[Número] minutos de [prática] que mudam a vida de quem [contexto do público].\" com [colchetes] editáveis",
+      "gancho_textual": "5 MINUTOS DE MOBILIDADE PRO QUADRIL",
+      "gancho_visual": "no chão do estúdio, fazendo uma abertura de quadril devagar",
+      "exemplos_verbais": [
+        "5 minutos de mobilidade de quadril que mudam a sua vida quem passa o dia sentado.",
+        "Cinco hábitos simples que consertam o seu sono sem precisar de nenhum remédio."
+      ]
+    },
+    {
+      "numero": 36,
+      "familia": "Lista / número",
+      "familia_numero": 4,
+      "categoria": "Salvar",
+      "modelo": "\"[Número] formas de [ação difícil] sem [medo comum].\"",
+      "gancho_textual": "3 JEITOS DE DIZER NÃO SEM CULPA.",
+      "gancho_visual": "poltrona, luz suave, gesto firme e gentil, tom didático.",
+      "exemplos_verbais": [
+        "3 formas de dizer não sem parecer grosseira e sem se sentir culpada depois.",
+        "2 testes simples pra descobrir se a dormência na sua mão é túnel do carpo."
+      ]
+    },
+    {
+      "numero": 37,
+      "familia": "Lista / número",
+      "familia_numero": 4,
+      "categoria": "Salvar",
+      "modelo": "\"[Número] sinais de que você precisa de [tratamento] e está ignorando.\"",
+      "gancho_textual": "3 SINAIS DE QUE PRECISA DE CANAL",
+      "gancho_visual": "apontando para o rosto e contando nos dedos, expressão séria.",
+      "exemplos_verbais": [
+        "Três sinais de que você precisa de canal e está fingindo que não é nada.",
+        "Três mitos sobre melasma que fazem você tratar do jeito errado por anos."
+      ]
+    },
+    {
+      "numero": 38,
+      "familia": "Lista / número",
+      "familia_numero": 4,
+      "categoria": "Salvar",
+      "modelo": "\"Três exames que [público] evita e que levam menos de [tempo curto].\" com [público] e [tempo]",
+      "gancho_textual": "3 EXAMES QUE O HOMEM EVITA",
+      "gancho_visual": "sentado na beira da maca, tom direto e sem constrangimento",
+      "exemplos_verbais": [
+        "Três exames que quase todo homem evita e que juntos levam menos de uma manhã pra fazer.",
+        "4 sinais de que você já devia ter procurado terapia faz tempo."
+      ]
+    },
+    {
+      "numero": 39,
+      "familia": "Lista / número",
+      "familia_numero": 4,
+      "categoria": "Salvar",
+      "modelo": "\"[Número] tipos de [problema] e o tratamento certo pra cada um. Fazer o errado só piora.\"",
+      "gancho_textual": "4 TIPOS DE MANCHA, 4 CAMINHOS",
+      "gancho_visual": "no espelho, apontando pra pontos diferentes do rosto como se cada um fosse um tipo",
+      "exemplos_verbais": [
+        "Quatro tipos de mancha no rosto e o tratamento certo pra cada uma. Passar o creme errado só piora.",
+        "3 hábitos silenciosos do perfeccionismo que te deixam paralisada."
+      ]
+    },
+    {
+      "numero": 40,
+      "familia": "Lista / número",
+      "familia_numero": 4,
+      "categoria": "Salvar",
+      "modelo": "\"[Número] sinais de que [tratamento] funciona e [número] de que você tá jogando dinheiro fora.\"",
+      "gancho_textual": "3 QUE FUNCIONAM, 3 QUE ENGANAM",
+      "gancho_visual": "na maca, com o produto na mão, dividindo o gesto entre um lado e o outro",
+      "exemplos_verbais": [
+        "Três sinais de que a celulite tem tratamento e três de que você tá jogando dinheiro fora.",
+        "7 minutos por dia de alongamento e a sua dor cervical some em duas semanas."
+      ]
+    },
+    {
+      "numero": 41,
+      "familia": "Confissão / vulnerabilidade (HERO)",
+      "familia_numero": 5,
+      "categoria": "Conexão",
+      "modelo": "\"Eu tinha vergonha de [situação pessoal] mesmo trabalhando com isso. Achava que [medo interno].\"",
+      "gancho_textual": "EU TINHA VERGONHA DA MINHA PELE",
+      "gancho_visual": "sentada na cabine, sem cliente, falando direto pra câmera de forma tranquila",
+      "exemplos_verbais": [
+        "Eu tinha vergonha de ser esteticista com a pele cheia de espinha. Achava que ninguém ia confiar em mim.",
+        "Eu já fui a nutricionista que vivia de dieta e escondia isso de todo mundo."
+      ]
+    },
+    {
+      "numero": 42,
+      "familia": "Confissão / vulnerabilidade (HERO)",
+      "familia_numero": 5,
+      "categoria": "Conexão",
+      "modelo": "\"Durante anos eu [fiz errado] e culpava [a desculpa fácil] pelo resultado que não vinha.\" com [colchetes] editáveis",
+      "gancho_textual": "EU CULPAVA A GENÉTICA PELO MEU ERRO",
+      "gancho_visual": "encostado no espelho, braços cruzados, falando baixo e sincero",
+      "exemplos_verbais": [
+        "Durante anos eu treinei errado e culpava minha genética pelo resultado que não vinha.",
+        "Já teve um dia em que eu chorei no carro antes de entrar pra atender alguém."
+      ]
+    },
+    {
+      "numero": 43,
+      "familia": "Confissão / vulnerabilidade (HERO)",
+      "familia_numero": 5,
+      "categoria": "Conexão",
+      "modelo": "\"Confesso: eu já [ação da qual me arrependo] só porque [pressão]. Nunca mais.\"",
+      "gancho_textual": "JÁ VENDI O QUE NÃO IA RESOLVER",
+      "gancho_visual": "na cabine, sentada de lado pra maca, tom sério e honesto",
+      "exemplos_verbais": [
+        "Confesso: eu já vendi procedimento que não ia resolver o problema da cliente só porque ela pediu. Nunca mais.",
+        "Eu já me emocionei vendo um paciente com vergonha do próprio sorriso."
+      ]
+    },
+    {
+      "numero": 44,
+      "familia": "Confissão / vulnerabilidade (HERO)",
+      "familia_numero": 5,
+      "categoria": "Conexão",
+      "modelo": "\"Eu também já achei que [crença limitante] era [interpretação errada].\"",
+      "gancho_textual": "EU ACHAVA QUE PEDIR AJUDA ERA FRAQUEZA.",
+      "gancho_visual": "poltrona, luz quente, meio sorriso, tom de quem já passou por isso.",
+      "exemplos_verbais": [
+        "Eu também já achei que pedir ajuda era sinal de fraqueza.",
+        "Eu tinha vergonha do meu próprio sorriso. Ninguém imagina isso de um dentista."
+      ]
+    },
+    {
+      "numero": 45,
+      "familia": "Confissão / vulnerabilidade (HERO)",
+      "familia_numero": 5,
+      "categoria": "Conexão",
+      "modelo": "\"Teve [pessoa] que [gesto marcante]. Isso mudou o jeito que eu trabalho.\"",
+      "gancho_textual": "UM PACIENTE MUDOU TUDO EM MIM",
+      "gancho_visual": "ao lado da cadeira vazia, olhando pra ela enquanto conta a história.",
+      "exemplos_verbais": [
+        "Teve um paciente que segurava a minha mão de tanto medo. Ele mudou o jeito que eu trabalho até hoje.",
+        "Passei um término achando que a culpa era toda minha. Não era."
+      ]
+    },
+    {
+      "numero": 46,
+      "familia": "Confissão / vulnerabilidade (HERO)",
+      "familia_numero": 5,
+      "categoria": "Conexão",
+      "modelo": "\"Já tive [pessoa] que eu não [ação que faltou]. Aprendi do jeito difícil.\" com [pessoa] e [ação]",
+      "gancho_textual": "UM PACIENTE ME ENSINOU A OUVIR",
+      "gancho_visual": "sentado na cadeira de atendimento, olhar baixo, tom grave",
+      "exemplos_verbais": [
+        "Já tive um paciente que eu não escutei do jeito que devia. Aprendi da pior forma a nunca mais repetir isso.",
+        "Já achei que reabilitação era só exercício, até perder um paciente pra depressão no meio do tratamento."
+      ]
+    },
+    {
+      "numero": 47,
+      "familia": "Confissão / vulnerabilidade (HERO)",
+      "familia_numero": 5,
+      "categoria": "Conexão",
+      "modelo": "\"Eu passei anos cuidando de [outros] e esquecendo de [mim mesma]. Aprendi que [lição].\"",
+      "gancho_textual": "CUIDAVA DE TODAS, MENOS DE MIM",
+      "gancho_visual": "no espelho da cabine, começando a passar creme no próprio rosto devagar",
+      "exemplos_verbais": [
+        "Eu passei anos cuidando da pele dos outros e esquecendo da minha. Aprendi que o exemplo tem que começar em mim.",
+        "No começo da carreira eu prometia branco de anúncio. Aprendi na marra que isso não existe."
+      ]
+    },
+    {
+      "numero": 48,
+      "familia": "Confissão / vulnerabilidade (HERO)",
+      "familia_numero": 5,
+      "categoria": "Conexão",
+      "modelo": "\"Durante muito tempo eu confundi [comportamento] com [o que eu achava que era].\"",
+      "gancho_textual": "EU CONFUNDIA ESTAR OCUPADA COM ESTAR BEM.",
+      "gancho_visual": "poltrona, luz quente, tom reflexivo, gesto pausado.",
+      "exemplos_verbais": [
+        "Durante muito tempo eu confundi estar ocupada com estar bem.",
+        "Eu vendia clareza pros outros e vivia perdido. Demorei pra admitir isso."
+      ]
+    },
+    {
+      "numero": 49,
+      "familia": "Confissão / vulnerabilidade (HERO)",
+      "familia_numero": 5,
+      "categoria": "Conexão",
+      "modelo": "\"Eu achava que precisava [o sacrifício exagerado] pra merecer algum [resultado].\" com [colchetes] editáveis",
+      "gancho_textual": "EU ACHAVA QUE TINHA QUE SOFRER PRA VALER",
+      "gancho_visual": "sentado no chão limpando o suor, falando calmo com a câmera",
+      "exemplos_verbais": [
+        "Eu achava que precisava sofrer em todo treino pra merecer algum resultado.",
+        "Eu perdi um paciente por um erro meu no começo da carreira. Nunca esqueci."
+      ]
+    },
+    {
+      "numero": 50,
+      "familia": "Confissão / vulnerabilidade (HERO)",
+      "familia_numero": 5,
+      "categoria": "Conexão",
+      "modelo": "\"Eu me comparava com [referência externa] e travava antes mesmo de começar.\" com [colchetes] editáveis",
+      "gancho_textual": "A COMPARAÇÃO ME PARALISAVA",
+      "gancho_visual": "olhando o celular com fotos de treino de outras pessoas, depois guardando o telefone",
+      "exemplos_verbais": [
+        "Eu me comparava com o corpo dos outros e travava antes mesmo de começar.",
+        "Levei anos pra fazer as pazes com a minha relação com a minha mãe. E tudo bem levar tempo."
+      ]
+    },
+    {
+      "numero": 51,
+      "familia": "Promessa de atalho",
+      "familia_numero": 6,
+      "categoria": "Levar pra venda",
+      "modelo": "\"Existe um jeito de [resolver dor] em [tempo curto], sem [frustração comum].\" com [dor], [tempo] e [frustração]",
+      "gancho_textual": "ENTENDA SEUS EXAMES DE UMA VEZ",
+      "gancho_visual": "de jaleco, segurando uma folha de resultados, gesto convidativo",
+      "exemplos_verbais": [
+        "Existe um jeito de entender todos os seus exames em uma consulta só, sem sair mais confuso do que entrou.",
+        "Existe um jeito de organizar a sua rotina de skincare em cinco minutos que economiza meses de tentativa e erro."
+      ]
+    },
+    {
+      "numero": 52,
+      "familia": "Promessa de atalho",
+      "familia_numero": 6,
+      "categoria": "Levar pra venda",
+      "modelo": "\"O caminho mais curto pra parar de [sofrer sintoma] cabe numa rotina de [tempo].\"",
+      "gancho_textual": "3 MINUTOS PRA UM PESCOÇO LIVRE",
+      "gancho_visual": "de pé fazendo rotação suave de pescoço, olhando para a câmera com confiança",
+      "exemplos_verbais": [
+        "O caminho mais curto pra parar de sentir o pescoço travado toda manhã cabe numa rotina de 3 minutos.",
+        "Uma pergunta antes de dormir que desacelera os seus pensamentos sem remédio nenhum."
+      ]
+    },
+    {
+      "numero": 53,
+      "familia": "Promessa de atalho",
+      "familia_numero": 6,
+      "categoria": "Levar pra venda",
+      "modelo": "\"Tem um caminho mais curto pra [objetivo], e ele não começa em [solução óbvia].\" com [objetivo] e [solução]",
+      "gancho_textual": "UM CAMINHO ANTES DO REMÉDIO",
+      "gancho_visual": "de jaleco, gesto de quem aponta uma direção",
+      "exemplos_verbais": [
+        "Tem um caminho mais curto pra baixar a sua pressão, e ele não começa na farmácia.",
+        "Dá pra recuperar a sobrancelha falhada sem esperar crescer. Existe um caminho e ele começa com uma avaliação comigo."
+      ]
+    },
+    {
+      "numero": 54,
+      "familia": "Promessa de atalho",
+      "familia_numero": 6,
+      "categoria": "Levar pra venda",
+      "modelo": "\"Você já tentou de tudo sozinha. E se o problema for justamente [fazer sozinha]? Vem que eu te mostro.\"",
+      "gancho_textual": "VOCÊ TENTOU SOZINHA TEMPO DEMAIS",
+      "gancho_visual": "na maca, com as mãos em posição de manobra, olhando pra câmera com convite",
+      "exemplos_verbais": [
+        "Você já tentou de tudo pra celulite sozinha. E se o problema for justamente fazer sozinha? Vem que eu te mostro o certo.",
+        "Dá pra definir o abdômen sem fazer mil abdominais por dia. O segredo é outro."
+      ]
+    },
+    {
+      "numero": 55,
+      "familia": "Promessa de atalho",
+      "familia_numero": 6,
+      "categoria": "Levar pra venda",
+      "modelo": "\"Você [mantém o hábito] sem depender de [o recurso frágil], e eu te mostro como.\" com [colchetes] editáveis",
+      "gancho_textual": "CONSTÂNCIA SEM DEPENDER DE VONTADE",
+      "gancho_visual": "amarrando o tênis com tranquilidade na porta, pronto pra sair",
+      "exemplos_verbais": [
+        "Você mantém a constância sem depender de força de vontade, e eu te mostro como.",
+        "Existe uma ordem certa pra resolver o seu cansaço, e ela começa bem antes da farmácia."
+      ]
+    },
+    {
+      "numero": 56,
+      "familia": "Promessa de atalho",
+      "familia_numero": 6,
+      "categoria": "Levar pra venda",
+      "modelo": "\"Depois [da fase] dá pra [objetivo] sim, com [a solução] certa pra sua fase.\" com [colchetes] editáveis",
+      "gancho_textual": "GANHAR MÚSCULO DEPOIS DOS 40 É POSSÍVEL",
+      "gancho_visual": "ao lado de um aluno mais velho fazendo uma rosca com halteres, incentivando",
+      "exemplos_verbais": [
+        "Depois dos 40 dá pra ganhar músculo sim, com o treino certo pra sua fase.",
+        "Um passo pequeno pra sair da procrastinação hoje, sem precisar de disciplina de ferro."
+      ]
+    },
+    {
+      "numero": 57,
+      "familia": "Promessa de atalho",
+      "familia_numero": 6,
+      "categoria": "Levar pra venda",
+      "modelo": "\"Você pode voltar a [atividade] sem [dor] mais cedo do que imagina, com o [método] certo.\"",
+      "gancho_textual": "VOLTE A CORRER SEM DOR",
+      "gancho_visual": "apontando para o tornozelo e depois fazendo um pequeno salto controlado",
+      "exemplos_verbais": [
+        "Você pode voltar a correr sem dor no tornozelo mais cedo do que imagina, com o protocolo certo.",
+        "Você não precisa de dez passos pra frear os primeiros sinais de idade, precisa dos três certos."
+      ]
+    },
+    {
+      "numero": 58,
+      "familia": "Promessa de atalho",
+      "familia_numero": 6,
+      "categoria": "Levar pra venda",
+      "modelo": "\"[Resultado] mais rápido existe, e depende de uma escolha que pouca gente faz.\"",
+      "gancho_textual": "APARELHO PODE SER MAIS RÁPIDO",
+      "gancho_visual": "segurando dois tipos de aparelho, comparando na mão.",
+      "exemplos_verbais": [
+        "Tratamento ortodôntico mais rápido existe sim, e depende de uma escolha que pouca gente faz.",
+        "Dá pra aliviar essa dor no pescoço em casa, hoje, com um movimento só."
+      ]
+    },
+    {
+      "numero": 59,
+      "familia": "Promessa de atalho",
+      "familia_numero": 6,
+      "categoria": "Levar pra venda",
+      "modelo": "\"[Pouco feito bem] vale mais que [muito feito mal].\"",
+      "gancho_textual": "2 MINUTOS BEM FEITOS BASTAM",
+      "gancho_visual": "apontando pro relógio e depois escovando devagar, com capricho.",
+      "exemplos_verbais": [
+        "Dois minutos bem feitos por dia valem mais que cinco minutos feitos de qualquer jeito.",
+        "Existe uma forma de emagrecer sem passar fome, e ela cabe na sua rotina de verdade."
+      ]
+    },
+    {
+      "numero": 60,
+      "familia": "Promessa de atalho",
+      "familia_numero": 6,
+      "categoria": "Levar pra venda",
+      "modelo": "\"Você consegue [fazer sozinho a tarefa] sem se perder [no ambiente].\" com [colchetes] editáveis",
+      "gancho_textual": "MONTE SEU TREINO SOZINHO SEM SE PERDER",
+      "gancho_visual": "entregando uma ficha de treino simples e apontando os aparelhos ao redor",
+      "exemplos_verbais": [
+        "Você consegue montar o seu próprio treino de iniciante sem se perder na academia.",
+        "Dá pra atravessar a menopausa com um plano claro, sem passar anos na tentativa e erro."
+      ]
+    },
+    {
+      "numero": 61,
+      "familia": "Pergunta que fisga",
+      "familia_numero": 7,
+      "categoria": "Compartilhamento",
+      "modelo": "\"Você sabe qual é [o item] que a maioria usa errado todo dia?\"",
+      "gancho_textual": "VOCÊ USA ISSO ERRADO?",
+      "gancho_visual": "segurando um produto, olhar de pergunta",
+      "exemplos_verbais": [
+        "Você sabe qual é o produto de skincare que a maioria usa errado todo santo dia?",
+        "Por que a sua dor no ombro sempre volta depois que você para o tratamento?"
+      ]
+    },
+    {
+      "numero": 62,
+      "familia": "Pergunta que fisga",
+      "familia_numero": 7,
+      "categoria": "Compartilhamento",
+      "modelo": "\"E se [problema que você teme] não for [causa X], e sim [causa Y reversível]?\"",
+      "gancho_textual": "E SE NÃO FOR GORDURA?",
+      "gancho_visual": "nutri apontando pra própria barriga, de perfil",
+      "exemplos_verbais": [
+        "E se a sua barriga não for gordura, e sim inchaço que some em 3 dias?",
+        "E se a sua ansiedade não fosse o problema, e sim um recado que você nunca ouviu?"
+      ]
+    },
+    {
+      "numero": 63,
+      "familia": "Pergunta que fisga",
+      "familia_numero": 7,
+      "categoria": "Compartilhamento",
+      "modelo": "\"Você já parou pra pensar por que [sintoma] sempre acontece em [padrão]?\" com [sintoma] e [padrão]",
+      "gancho_textual": "POR QUE SEMPRE NO MESMO HORÁRIO?",
+      "gancho_visual": "encostado na mesa, mão de leve na têmpora, tom pensativo",
+      "exemplos_verbais": [
+        "Você já parou pra pensar por que a dor de cabeça sempre bate no mesmo horário do dia?",
+        "Cardio ou musculação: qual dos dois seca mais rápido? A resposta surpreende."
+      ]
+    },
+    {
+      "numero": 64,
+      "familia": "Pergunta que fisga",
+      "familia_numero": 7,
+      "categoria": "Compartilhamento",
+      "modelo": "\"O que [a parte do corpo/o tema] estaria dizendo se pudesse falar com você agora?\"",
+      "gancho_textual": "O QUE A PELE DIRIA?",
+      "gancho_visual": "olhando pro próprio reflexo no espelho",
+      "exemplos_verbais": [
+        "O que a sua pele estaria dizendo se ela pudesse falar com você agora?",
+        "Por que o aparelho incomoda tanto justamente nos primeiros dias?"
+      ]
+    },
+    {
+      "numero": 65,
+      "familia": "Pergunta que fisga",
+      "familia_numero": 7,
+      "categoria": "Compartilhamento",
+      "modelo": "\"Você já parou pra pensar por que [o problema] aparece justo em [momento ruim]?\"",
+      "gancho_textual": "POR QUE JUSTO AGORA?",
+      "gancho_visual": "gesto pensativo no consultório",
+      "exemplos_verbais": [
+        "Você já parou pra pensar por que a acne aparece justo perto de datas importantes?",
+        "Sentir dor durante o treino é normal ou é o seu corpo pedindo pra você parar?"
+      ]
+    },
+    {
+      "numero": 66,
+      "familia": "Pergunta que fisga",
+      "familia_numero": 7,
+      "categoria": "Compartilhamento",
+      "modelo": "\"Você já parou pra pensar por que [hábito inconsciente]? Cada [gesto] leva [consequência].\"",
+      "gancho_textual": "QUANTAS VEZES VOCÊ TOCA O ROSTO?",
+      "gancho_visual": "levando a mão ao rosto e parando no ar, olhando pra câmera",
+      "exemplos_verbais": [
+        "Você já parou pra pensar por que passa a mão no rosto o dia inteiro sem perceber? Cada toque leva tudo que tá na sua mão.",
+        "Qual foi a última vez que você fez um exame de sangue completo? Consegue lembrar sem hesitar?"
+      ]
+    },
+    {
+      "numero": 67,
+      "familia": "Pergunta que fisga",
+      "familia_numero": 7,
+      "categoria": "Compartilhamento",
+      "modelo": "\"Se você tivesse que escolher [um só item] pra levar numa ilha deserta, qual seria?\"",
+      "gancho_textual": "UM SÓ PRODUTO, QUAL?",
+      "gancho_visual": "segurando dois produtos, fingindo escolher",
+      "exemplos_verbais": [
+        "Se você tivesse que apostar num único produto pra levar pra uma ilha deserta, qual seria?",
+        "Será que o jejum funciona pra você ou você só está passando fome à toa?"
+      ]
+    },
+    {
+      "numero": 68,
+      "familia": "Pergunta que fisga",
+      "familia_numero": 7,
+      "categoria": "Compartilhamento",
+      "modelo": "\"Se o seu [órgão] pudesse falar, o que ele reclamaria de você?\" com [órgão]",
+      "gancho_textual": "O QUE SEU INTESTINO DIRIA?",
+      "gancho_visual": "tom leve e bem-humorado, gesto na altura do abdômen",
+      "exemplos_verbais": [
+        "Se o seu intestino pudesse falar, o que ele estaria reclamando de você essa semana?",
+        "Pra crescer o músculo, o que pesa mais: a carga ou o número de repetições?"
+      ]
+    },
+    {
+      "numero": 69,
+      "familia": "Pergunta que fisga",
+      "familia_numero": 7,
+      "categoria": "Compartilhamento",
+      "modelo": "\"Por que [tratamento] funciona em uma pessoa e na outra não? Não é sorte, é [fator individual].\"",
+      "gancho_textual": "POR QUE FUNCIONA EM UMA E NA OUTRA NÃO?",
+      "gancho_visual": "na maca, mãos em posição de manobra, olhando pra câmera com pergunta",
+      "exemplos_verbais": [
+        "Por que a drenagem funciona numa amiga e na outra não? Não é sorte, é o que cada corpo tá pedindo naquele momento.",
+        "Você sabe a diferença entre tártaro e placa? Porque tratar cada um muda tudo."
+      ]
+    },
+    {
+      "numero": 70,
+      "familia": "Pergunta que fisga",
+      "familia_numero": 7,
+      "categoria": "Compartilhamento",
+      "modelo": "\"Por que quem ignora [problema pequeno] sofre bem mais lá na frente?\"",
+      "gancho_textual": "POR QUE CÁRIE DE LEITE COBRA DEPOIS?",
+      "gancho_visual": "segurando um modelo de arcada infantil, tom explicativo.",
+      "exemplos_verbais": [
+        "Por que criança que não trata a cárie de leite sofre bem mais lá na frente?",
+        "Você cuidaria mais do seu coração se soubesse a idade real que ele tem hoje?"
+      ]
+    },
+    {
+      "numero": 71,
+      "familia": "Antes e depois / comparação",
+      "familia_numero": 8,
+      "categoria": "Levar pra venda",
+      "modelo": "\"Esse foi o [estado antes]. Agora olha o depois de [tempo/tratamento].\"",
+      "gancho_textual": "ANTES E DEPOIS DE 3 CONSULTAS",
+      "gancho_visual": "segurando o celular com a foto do antes ao lado do rosto.",
+      "exemplos_verbais": [
+        "Esse foi o sorriso dele antes. Agora olha o depois de só três consultas com lente.",
+        "Essa é a mesma pele com trinta dias de diferença. Nada de filtro, só protocolo certo e constância."
+      ]
+    },
+    {
+      "numero": 72,
+      "familia": "Antes e depois / comparação",
+      "familia_numero": 8,
+      "categoria": "Levar pra venda",
+      "modelo": "\"De um lado [com o cuidado], do outro [sem o cuidado]. A diferença assusta.\"",
+      "gancho_textual": "O MESMO ROSTO, DOIS CAMINHOS",
+      "gancho_visual": "dividindo o rosto ao meio com a mão",
+      "exemplos_verbais": [
+        "De um lado a pele com a rotina certa, do outro a mesma pessoa sem cuidar. A diferença assusta.",
+        "A pressão dela vivia nas alturas. Sem aumentar remédio, em oito semanas ela normalizou."
+      ]
+    },
+    {
+      "numero": 73,
+      "familia": "Antes e depois / comparação",
+      "familia_numero": 8,
+      "categoria": "Levar pra venda",
+      "modelo": "\"A diferença de quem [faz sozinho] e de quem [faz com você] aparece já em [prazo].\"",
+      "gancho_textual": "SOZINHO x COM ACOMPANHAMENTO",
+      "gancho_visual": "no mat, mostrando um alongamento torto e depois o mesmo bem alinhado",
+      "exemplos_verbais": [
+        "A diferença de quem alonga sozinho e de quem faz reabilitação guiada aparece já no primeiro mês.",
+        "Antes: manchas por todo lado. Depois: pele uniforme. E não foi milagre, foi constância."
+      ]
+    },
+    {
+      "numero": 74,
+      "familia": "Antes e depois / comparação",
+      "familia_numero": 8,
+      "categoria": "Levar pra venda",
+      "modelo": "\"[Muito feito mal] contra [pouco feito bem]: adivinha quem [tem resultado].\" com [colchetes] editáveis",
+      "gancho_textual": "20 PELA METADE x 5 BEM FEITOS",
+      "gancho_visual": "segurando duas fichas, uma enorme e uma pequena, e apontando pra menor",
+      "exemplos_verbais": [
+        "Vinte exercícios pela metade contra cinco feitos com técnica: adivinha quem cresce.",
+        "Marmita de antes: sem graça e enjoativa. Depois: você briga pra chegar a hora."
+      ]
+    },
+    {
+      "numero": 75,
+      "familia": "Antes e depois / comparação",
+      "familia_numero": 8,
+      "categoria": "Levar pra venda",
+      "modelo": "\"Antes ele evitava [ação]. Depois voltou a [ação], sem medo.\"",
+      "gancho_textual": "ANTES EVITAVA, AGORA COME DE TUDO",
+      "gancho_visual": "segurando a prótese e depois apontando o próprio sorriso confiante.",
+      "exemplos_verbais": [
+        "Antes ele evitava mastigar de tanto incômodo. Depois voltou a comer de tudo, sem medo.",
+        "Comprar dez cremes por ano custa mais caro que um protocolo bem feito. E o resultado é o oposto."
+      ]
+    },
+    {
+      "numero": 76,
+      "familia": "Antes e depois / comparação",
+      "familia_numero": 8,
+      "categoria": "Levar pra venda",
+      "modelo": "\"[O resultado] de quem começou em [momento A] e em [momento B] não é a mesma história.\"",
+      "gancho_textual": "30 x 45, A DIFERENÇA",
+      "gancho_visual": "gesto de firmeza na bochecha",
+      "exemplos_verbais": [
+        "A firmeza de quem começou a cuidar aos 30 e a de quem começou aos 45 não é a mesma história.",
+        "Essa perna tinha celulite grau três. Depois de dez sessões, ela sumiu de vista. Sem promessa mágica, só trabalho."
+      ]
+    },
+    {
+      "numero": 77,
+      "familia": "Antes e depois / comparação",
+      "familia_numero": 8,
+      "categoria": "Levar pra venda",
+      "modelo": "\"Antes [comportamento de insegurança]. Depois de [processo sério], [transformação real].\" com [comportamento], [processo] e [transformação]",
+      "gancho_textual": "ATÉ O JEITO DE ANDAR MUDOU",
+      "gancho_visual": "em pé no consultório, tom acolhedor, sorriso sincero",
+      "exemplos_verbais": [
+        "Antes ela evitava o espelho. Depois de emagrecer com um plano sério, até o jeito de andar mudou.",
+        "Antes: aquele apagão depois do almoço. Depois: tarde inteira de energia."
+      ]
+    },
+    {
+      "numero": 78,
+      "familia": "Antes e depois / comparação",
+      "familia_numero": 8,
+      "categoria": "Levar pra venda",
+      "modelo": "\"[Diagnóstico grave com sentença]. Hoje, [resultado sem a intervenção temida].\"",
+      "gancho_textual": "COM CIRURGIA MARCADA x SEM DOR",
+      "gancho_visual": "segurando o modelo de coluna, depois abrindo as mãos como quem mostra \"resolvido\"",
+      "exemplos_verbais": [
+        "Diagnóstico de hérnia com indicação de cirurgia. Hoje, sem dor e sem bisturi.",
+        "Treino em casa no improviso contra treino em casa estruturado: mesmo lugar, resultados opostos."
+      ]
+    },
+    {
+      "numero": 79,
+      "familia": "Antes e depois / comparação",
+      "familia_numero": 8,
+      "categoria": "Levar pra venda",
+      "modelo": "\"[Problema] sem controle e [problema] controlado são duas versões da mesma pessoa.\"",
+      "gancho_textual": "COM E SEM CONTROLE",
+      "gancho_visual": "apontando pra vermelhidão na bochecha",
+      "exemplos_verbais": [
+        "Rosácea sem controle e rosácea controlada são dois rostos diferentes da mesma pessoa.",
+        "Chegar aos 40 sem treinar contra chegar aos 40 treinando: dois corpos, duas histórias."
+      ]
+    },
+    {
+      "numero": 80,
+      "familia": "Antes e depois / comparação",
+      "familia_numero": 8,
+      "categoria": "Levar pra venda",
+      "modelo": "\"Antes: [a limitação do dia a dia]. Depois: [a nova disposição] o dia todo.\" com [colchetes] editáveis",
+      "gancho_textual": "ANTES: SEM ENERGIA. DEPOIS: DISPOSIÇÃO",
+      "gancho_visual": "sentado arrastado no banco e depois de pé, animado, batendo palma",
+      "exemplos_verbais": [
+        "Antes: sem energia pra brincar com os filhos. Depois: disposição sobrando o dia todo.",
+        "Ela chegou de boca fechada, com vergonha. Saiu sorrindo pra câmera sem pensar."
+      ]
+    },
+    {
+      "numero": 81,
+      "familia": "Provocação / callout",
+      "familia_numero": 9,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Você não tá [no diagnóstico fácil], você tá [sem o hábito]. E ninguém quer te dizer.\" com [colchetes] editáveis",
+      "gancho_textual": "NÃO É O CORPO, É A CONSTÂNCIA",
+      "gancho_visual": "de braços cruzados na frente do espelho, encarando a câmera com firmeza",
+      "exemplos_verbais": [
+        "Você não tá acima do peso, você tá sem constância. E isso ninguém quer te dizer.",
+        "Você cuida do carro, do celular, da roupa, e trata a sua pele como se ela fosse durar sem nada. Ela não vai."
+      ]
+    },
+    {
+      "numero": 82,
+      "familia": "Provocação / callout",
+      "familia_numero": 9,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Você trata melhor [objeto] do que [você mesmo]. Um faz revisão, e você?\" com [objeto]",
+      "gancho_textual": "VOCÊ CUIDA MAIS DO CARRO",
+      "gancho_visual": "braços cruzados, tom provocativo com um leve sorriso",
+      "exemplos_verbais": [
+        "Você trata melhor o carro do que o próprio corpo. O carro faz revisão em dia, e você?",
+        "Parar de treinar por causa da dor no joelho é o jeito mais rápido de nunca melhorar."
+      ]
+    },
+    {
+      "numero": 83,
+      "familia": "Provocação / callout",
+      "familia_numero": 9,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Você gasta com [produto inútil] achando que resolve. É dinheiro no lixo.\"",
+      "gancho_textual": "VOCÊ JOGA DINHEIRO FORA",
+      "gancho_visual": "segurando várias pastas na mão e balançando a cabeça em negativa.",
+      "exemplos_verbais": [
+        "Você gasta todo mês com pasta clareadora achando que resolve. Está jogando dinheiro fora.",
+        "Falar que não tem tempo pro check-up é fácil. Difícil é achar tempo pra uma internação."
+      ]
+    },
+    {
+      "numero": 84,
+      "familia": "Provocação / callout",
+      "familia_numero": 9,
+      "categoria": "Parar o scroll",
+      "modelo": "\"[Atalho popular] não é [transformação], é adiar o problema.\"",
+      "gancho_textual": "SHAKE NÃO É COMIDA.",
+      "gancho_visual": "nutri afastando um copo de shake da frente",
+      "exemplos_verbais": [
+        "Trocar refeição por shake não é reeducação, é adiar o problema.",
+        "Você confia mais no vídeo de um influenciador do que no seu próprio exame de sangue."
+      ]
+    },
+    {
+      "numero": 85,
+      "familia": "Provocação / callout",
+      "familia_numero": 9,
+      "categoria": "Parar o scroll",
+      "modelo": "\"[Prazer normal em ocasião normal] não é [culpa exagerada]. Para com isso.\"",
+      "gancho_textual": "BOLO DE ANIVERSÁRIO NÃO É PECADO.",
+      "gancho_visual": "nutri servindo uma fatia de bolo sem nenhum drama",
+      "exemplos_verbais": [
+        "Comer um pedaço de bolo no aniversário não é recaída. Para com isso.",
+        "Você confia no seu contador mas nunca entendeu nada do que ele faz. Isso é perigoso."
+      ]
+    },
+    {
+      "numero": 86,
+      "familia": "Provocação / callout",
+      "familia_numero": 9,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Se o seu [profissional] nunca te falou disso, talvez seja hora de trocar.\"",
+      "gancho_textual": "SEU DENTISTA NUNCA TE FALOU ISSO?",
+      "gancho_visual": "de jaleco, gesto firme com a mão, olhar sério.",
+      "exemplos_verbais": [
+        "Se o seu dentista nunca te falou disso, talvez seja hora de trocar de dentista.",
+        "Chamar cansaço de preguiça é o jeito mais rápido de piorar. Encara isso."
+      ]
+    },
+    {
+      "numero": 87,
+      "familia": "Provocação / callout",
+      "familia_numero": 9,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Se você [obsessão diária] e [isso decide seu humor], o problema não é [o número].\"",
+      "gancho_textual": "JOGA ESSA BALANÇA FORA.",
+      "gancho_visual": "nutri empurrando de leve uma balança pra debaixo do armário com o pé",
+      "exemplos_verbais": [
+        "Se você se pesa todo dia e o número decide seu humor, o problema não é o peso.",
+        "Chega de acreditar em promessa de creme que apaga rugas da noite pro dia. Isso não existe."
+      ]
+    },
+    {
+      "numero": 88,
+      "familia": "Provocação / callout",
+      "familia_numero": 9,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Você não está [desculpa comum]. Você está [o medo por trás da desculpa].\"",
+      "gancho_textual": "NÃO É FALTA DE TEMPO. É MEDO DE PARAR.",
+      "gancho_visual": "consultório, luz baixa, tom sério, câmera próxima.",
+      "exemplos_verbais": [
+        "Você não está sem tempo pra cuidar de você. Você está com medo do que sente quando para.",
+        "Se você ignora aquela pinta que mudou porque acha frescura, esse aviso é sério."
+      ]
+    },
+    {
+      "numero": 89,
+      "familia": "Provocação / callout",
+      "familia_numero": 9,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Não é [a desculpa] que te trava, é que você [desiste cedo] antes de acontecer.\" com [colchetes] editáveis",
+      "gancho_textual": "NÃO É GENÉTICA, É QUE VOCÊ DESISTE",
+      "gancho_visual": "de braços cruzados perto do rack, olhar firme e direto pra câmera",
+      "exemplos_verbais": [
+        "Não é a sua genética que te trava, é que você desiste antes de a coisa acontecer.",
+        "Você reclama da oleosidade mas lava o rosto cinco vezes por dia. O problema pode ser você."
+      ]
+    },
+    {
+      "numero": 90,
+      "familia": "Provocação / callout",
+      "familia_numero": 9,
+      "categoria": "Parar o scroll",
+      "modelo": "\"[O gesto que a pessoa acha carinho] não é cuidado. É a forma mais comum de prejudicar.\"",
+      "gancho_textual": "ISSO NÃO É AMOR",
+      "gancho_visual": "no consultório veterinário, com um pet ao lado",
+      "exemplos_verbais": [
+        "Amar seu pet não é dar comida demais. É a forma mais comum de prejudicar ele.",
+        "Segue trinta perfis de estética e não aplica nenhum. Informação sem ação é só entretenimento com culpa."
+      ]
+    },
+    {
+      "numero": 91,
+      "familia": "Novidade / tendência",
+      "familia_numero": 10,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Chegou uma técnica de [procedimento] que não usa [método antigo]. E ela tá mudando [experiência].\"",
+      "gancho_textual": "A LIMPEZA SEM EXTRAÇÃO MANUAL",
+      "gancho_visual": "na cabine, segurando o novo aparelho e mostrando pra câmera de perto",
+      "exemplos_verbais": [
+        "Chegou uma técnica de limpeza de pele que não usa a mão pra espremer nada. E ela tá mudando o pós de todo mundo.",
+        "Tem um método de glúteo que tá tomando conta da academia, e não é o que você imagina."
+      ]
+    },
+    {
+      "numero": 92,
+      "familia": "Novidade / tendência",
+      "familia_numero": 10,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Tem um exame novo que mostra [risco] anos antes de [sintoma] aparecer.\" com [risco] e [sintoma]",
+      "gancho_textual": "UM EXAME QUE ANTECIPA O RISCO",
+      "gancho_visual": "apontando pra uma imagem de exame na tela do computador",
+      "exemplos_verbais": [
+        "Tem um exame novo que mostra o risco do coração anos antes de qualquer sintoma aparecer.",
+        "Chegou a moda das canetas de emagrecer, mas ninguém te conta o que vem depois."
+      ]
+    },
+    {
+      "numero": 93,
+      "familia": "Novidade / tendência",
+      "familia_numero": 10,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Acabou de sair [uma novidade] sobre [tema] que muda o que a gente fazia até ontem.\"",
+      "gancho_textual": "SAIU AGORA",
+      "gancho_visual": "com o celular na mão, em tom de notícia",
+      "exemplos_verbais": [
+        "Acabou de sair um estudo sobre protetor solar que muda o que a gente recomendava até ontem.",
+        "Esse método de reabilitação de joelho está bombando entre atletas, e agora dá pra fazer em casa."
+      ]
+    },
+    {
+      "numero": 94,
+      "familia": "Novidade / tendência",
+      "familia_numero": 10,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Essa nova moda de [exagero da vez] está fazendo mais mal do que bem.\"",
+      "gancho_textual": "A NOVA MODA QUE SABOTA",
+      "gancho_visual": "bancada cheia de produtos, cara de dúvida",
+      "exemplos_verbais": [
+        "Essa nova moda de rotina de skincare com quinze passos está fazendo mais mal do que bem.",
+        "O treino híbrido, força mais cardio no mesmo dia, é a tendência que chegou pra ficar."
+      ]
+    },
+    {
+      "numero": 95,
+      "familia": "Novidade / tendência",
+      "familia_numero": 10,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Agora dá pra [acompanhar algo] sem [incômodo antigo].\" com [acompanhar] e [incômodo]",
+      "gancho_textual": "SEM FURAR O DEDO O DIA TODO",
+      "gancho_visual": "mostrando um sensor discreto no braço, tom de novidade prática",
+      "exemplos_verbais": [
+        "Agora dá pra acompanhar o açúcar no sangue sem furar o dedo o dia inteiro.",
+        "A tendência de sobrancelha desse ano não é a de fio a fio nem a laminada. É uma que valoriza o formato natural do seu rosto."
+      ]
+    },
+    {
+      "numero": 96,
+      "familia": "Novidade / tendência",
+      "familia_numero": 10,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Tem uma palavra da moda agora, chamam de [termo popular]. Só que virou [uso distorcido].\"",
+      "gancho_textual": "VIRARAM TUDO EM GATILHO. E ISSO É UM PROBLEMA.",
+      "gancho_visual": "ambiente aconchegante, luz quente, tom didático e atual, olhar direto.",
+      "exemplos_verbais": [
+        "Tem uma palavra da moda pra tudo agora, chamam de gatilho. Só que virou desculpa pra fugir de tudo.",
+        "O ácido que virou febre no verão pode não ser pra sua pele, e ninguém está avisando."
+      ]
+    },
+    {
+      "numero": 97,
+      "familia": "Novidade / tendência",
+      "familia_numero": 10,
+      "categoria": "Parar o scroll",
+      "modelo": "\"[Produto em alta] virou febre. Mas será que vale mesmo?\"",
+      "gancho_textual": "ESSA ESCOVA VALE A FEBRE?",
+      "gancho_visual": "segurando uma escova sônica ligada, mostrando a vibração.",
+      "exemplos_verbais": [
+        "A escova que faz milhares de movimentos por minuto virou febre. Mas será que ela vale mesmo?",
+        "Treino curto de alta intensidade tá em todo canto agora, mas quase ninguém faz certo."
+      ]
+    },
+    {
+      "numero": 98,
+      "familia": "Novidade / tendência",
+      "familia_numero": 10,
+      "categoria": "Parar o scroll",
+      "modelo": "\"Existe [novidade] pra [caso específico] que os métodos comuns não resolvem.\"",
+      "gancho_textual": "CLAREAMENTO POR DENTRO DO DENTE",
+      "gancho_visual": "apontando pra um único dente escurecido num modelo dental.",
+      "exemplos_verbais": [
+        "Existe um clareamento feito por dentro pra aquele dente escuro que nunca branqueia por fora.",
+        "Apareceu uma tendência nova de hidratação e, surpresa, ela faz sentido."
+      ]
+    },
+    {
+      "numero": 99,
+      "familia": "Novidade / tendência",
+      "familia_numero": 10,
+      "categoria": "Parar o scroll",
+      "modelo": "\"O número atualizado de [nutriente ou métrica] surpreendeu até quem já [tinha experiência].\" com [colchetes] editáveis",
+      "gancho_textual": "O NOVO NÚMERO DA PROTEÍNA POR DIA",
+      "gancho_visual": "na cozinha, segurando um pote e mostrando o rótulo com cara de surpresa",
+      "exemplos_verbais": [
+        "O número atualizado de proteína por dia surpreendeu até quem já treinava há anos.",
+        "Chegou uma técnica nova de respiração pra soltar a tensão do pescoço, e o efeito é quase imediato."
+      ]
+    },
+    {
+      "numero": 100,
+      "familia": "Novidade / tendência",
+      "familia_numero": 10,
+      "categoria": "Parar o scroll",
+      "modelo": "\"A maior tendência de [área] de [ano] é a mais velha do mundo: [verdade simples].\"",
+      "gancho_textual": "A NOVIDADE É COMER COMIDA DE VERDADE.",
+      "gancho_visual": "nutri mostrando ingredientes frescos e in natura na bancada",
+      "exemplos_verbais": [
+        "A maior tendência de nutrição de 2026 é a mais velha do mundo: comida de verdade.",
+        "Treinar depois dos 40 virou tendência, e a nova geração madura tá provando o porquê."
+      ]
+    }
+  ]
+}

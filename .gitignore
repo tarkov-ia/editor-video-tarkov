@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+_TARKOV/
+saida/
+saida_live/
+*.tmp
+.DS_Store
+Thumbs.db
